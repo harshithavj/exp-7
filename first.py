@@ -1,2 +1,2 @@
 print("vvce mysuru")
-print("CSE")
+print("CSE batch 2026")
