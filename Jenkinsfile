@@ -28,4 +28,4 @@ pipeline{
       echo 'FAILURE:CI Pipeline failed'
     }
   }
-  
+}  
